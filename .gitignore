@@ -4,3 +4,4 @@ frontend/.env
 backend/target/ 
 backend/.mvn/ 
 .DS_Store 
+backend/uploads/ 
